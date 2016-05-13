@@ -5,7 +5,7 @@ QuimP is written in Java as a set of ImageJ plugins, thus it can be run on any p
 ## Requirements
 
 The following components are required to run QuimP:
-- Java 8 or newer runtime (system-wide installation)
+- **Java 8** or newer runtime (system-wide installation)
 - ImageJ (or Fiji) in version 1.43 or later.  
 - QuimP core package - it can be downloaded from [here]()
 
