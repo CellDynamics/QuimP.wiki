@@ -2,7 +2,7 @@
 
 QuimP is written in Java as a set of ImageJ plugins, thus it can be run on any platform that supports Java (Windows, MacOS, Linux). A fast processor and at least 4 GB of RAM is recommended (more in case of large datasets). 
 
-## Requirements
+## Basic requirements
 
 The following components are required to run QuimP:
 - **Java 8** or newer runtime (system-wide installation)
@@ -19,4 +19,5 @@ Note that ImageJ as well as Fiji are shipped with embedded Java in version 6. To
 1. Download and install ImageJ or Fiji (recommended). Consult [Fiji FAQ](http://imagej.net/Frequently_Asked_Questions) how to run ImageJ or Fiji with **Java 8**.
 1. Download QuimP in latest available version [here]()
 1. Unpack the content of `QuimP-xxxx.zip` archive (`xxxx` string stands for current QuimP version) into `plugins` folder located in the installation directory of ImageJ.
-1. Run ImageJ/Fiji and head to `Plugnis` menu. The `QuimP-xxxx` entry should be available there.
+1. Run ImageJ/Fiji and head to the `Plugnis` menu. The `QuimP-xxxx` entry should be available there.
+
