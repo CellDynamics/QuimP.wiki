@@ -17,7 +17,7 @@ Note that ImageJ as well as Fiji are shipped with embedded Java in version 6. To
 
 1. Download and install Java 8. For MacOS or Linux extra configuration steps may be necessary. Consult documentation relevant to your system.
 1. Download and install ImageJ or Fiji (recommended). Consult [Fiji FAQ](http://imagej.net/Frequently_Asked_Questions) how to run ImageJ or Fiji with **Java 8**.
-1. Download QuimP in latest available version [here]()
+1. Download QuimP in latest available version from [here](http://www2.warwick.ac.uk/fac/sci/systemsbiology/staff/baniukiewicz/quimp/quimp-download/)
 1. Unpack the content of `QuimP-xxxx.zip` archive (`xxxx` string stands for current QuimP version) into `plugins` folder located in the installation directory of ImageJ.
 1. Run ImageJ/Fiji and head to the `Plugnis` menu. The `QuimP-xxxx` entry should be available there.
 
