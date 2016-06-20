@@ -7,6 +7,7 @@ You will find here all information regarding installation, usage, released versi
 You may be interested in:
 - [Requirements and installation](InstallationQuimP)
 - [Versions](Versions)
+ - [History](History)
  - [Road Map](Road Map)
 - [About QuimP history](HistoryQuimP)
 
