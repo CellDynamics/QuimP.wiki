@@ -9,7 +9,7 @@ You may be interested in:
 - [Versions](Versions)
  - [History](History)
  - [Road Map](Road Map)
-- [About QuimP history](HistoryQuimP)
+- [About QuimP](HistoryQuimP)
 
 ***
 
