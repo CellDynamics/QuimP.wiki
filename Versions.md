@@ -6,14 +6,10 @@ The versioning scheme has been changed as well. To be more compatible with Java 
 
 The QuimP package contains several default plugins that are versioned separately from QuimP. 
 
-# History 
+# Past versions 
 
-## Current version
-
-### Package QuimP-16.05.06
-### Package QuimP-16.03.17
-### QuimP11
-
+## QuimP11
+Last public version from previous development cycle.
 * [B] Fixed several minor bugs.
 * [F] Updated and tested with ImageJ 1.49a and MATLAB 2014a
 * [F] The ECMM and Q Analysis plugins will search for other .paQP in a directory and prompt to batch process files.
@@ -21,4 +17,3 @@ The QuimP package contains several default plugins that are versioned separately
 * [F] BOA can read in a previous segmentation using the LOAD button
 * [F] When editing segmentations the user can scroll between frames without leaving edit mode
 
-Last public version from previous development cycle.
