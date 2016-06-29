@@ -1,1 +1,1 @@
-_This software has been partially supported by **BBSRC Institute** and **The Software Sustainability Institute**_
+_This software has been partially supported by **BBSRC** and **The Software Sustainability Institute**_
