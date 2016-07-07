@@ -12,7 +12,8 @@ The following components are required to run QuimP:
 QuimP will also function with Fiji, an extended version of ImageJ, available here: http://pacific.mpi-cbg.de/wiki/index.php/Fiji.
 
 ~~Note that ImageJ as well as Fiji are shipped with embedded Java in version 6. To make QuimP working on these (default) installations, one must reconfigure them according to [this FAQ](http://imagej.net/Frequently_Asked_Questions) in order to promote **Java 8** over default **Java 6**.~~
-Since May 2016 Fiji officially supports Java 8. Every new installation comes with bundled Java 8, old installations can be also upgraded, see [this link] (http://imagej.net/2016-05-10_-_ImageJ_HOWTO_-_Java_8,_Java_6,_Java_3D) for details.   
+
+Since May 2016 Fiji officially supports Java 8. Every new installation comes with bundled **Java 8**, old installations can be also upgraded, see [this link] (http://imagej.net/2016-05-10_-_ImageJ_HOWTO_-_Java_8,_Java_6,_Java_3D) for details.   
 
 ## Installation procedure
 
