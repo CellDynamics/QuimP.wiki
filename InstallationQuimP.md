@@ -5,13 +5,14 @@ QuimP is written in Java as a set of ImageJ plugins, thus it can be run on any p
 ## Basic requirements
 
 The following components are required to run QuimP:
-- **Java 8** or newer runtime (system-wide installation)
 - ImageJ (or Fiji) in version 1.43 or later.  
-- QuimP core package - it can be downloaded from [here]()
+- QuimP core package - it can be downloaded from [here](http://www2.warwick.ac.uk/fac/sci/systemsbiology/staff/baniukiewicz/quimp/quimp-download)
+- _**Java 8** or newer runtime (system-wide installation)_ - only if you are upgrading old installation, see details below.
 
 QuimP will also function with Fiji, an extended version of ImageJ, available here: http://pacific.mpi-cbg.de/wiki/index.php/Fiji.
 
-Note that ImageJ as well as Fiji are shipped with embedded Java in version 6. To make QuimP working on these (default) installations, one must reconfigure them according to [this FAQ](http://imagej.net/Frequently_Asked_Questions) in order to promote **Java 8** over default **Java 6**.  
+~~Note that ImageJ as well as Fiji are shipped with embedded Java in version 6. To make QuimP working on these (default) installations, one must reconfigure them according to [this FAQ](http://imagej.net/Frequently_Asked_Questions) in order to promote **Java 8** over default **Java 6**.~~
+Since May 2016 Fiji officially supports Java 8. Every new installation comes with bundled Java 8, old installations can be also upgraded, see [this link] (http://imagej.net/2016-05-10_-_ImageJ_HOWTO_-_Java_8,_Java_6,_Java_3D) for details.   
 
 ## Installation procedure
 
