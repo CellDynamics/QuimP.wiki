@@ -2,7 +2,7 @@
 
 ## Logging
 
-By default QuimP uses _log4j2_ framework and logs only warnings and errors to *stderr*. To change this behaviour one can provide his own configuration file (in _xml_ format compatible with _log4j2_) or use one of default configurations provided in QuimP package. For example to get more informative logs, run Fiji as:
+By default QuimP uses _log4j2_ framework and logs only warnings and errors to *stderr*. To change this behaviour one can provide his own configuration file (in _xml_ format compatible with _log4j2_) or use one of default configurations included in QuimP package. For example to get more informative logs, run Fiji as:
 
 ```sh
 ./ImageJ-linux64 -Dquimp.debugLevel=qlog4j2.xml -- --java-home $JAVA_HOME
