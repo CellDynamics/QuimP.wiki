@@ -20,6 +20,7 @@ Since May 2016 Fiji officially supports Java 8. Every new installation comes wit
 1. Download and install ImageJ or [Fiji](http://fiji.sc/#download) (recommended).
 1. Download QuimP in latest available version from [here](http://www2.warwick.ac.uk/fac/sci/systemsbiology/staff/baniukiewicz/quimp/quimp-download/)
 1. Unpack the content of `QuimP-xxxx.zip` archive (`xxxx` string stands for current QuimP version) into `plugins` folder located in the installation directory of ImageJ.
+1. **Remove any previous Quimp_ package from `plugins`**
 1. Run ImageJ/Fiji and head to the `Plugnis` menu. The `QuimP-xxxx` entry should be available there.
 
 ## Installation procedure for existing installations
