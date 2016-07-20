@@ -3,6 +3,7 @@
 ## General information
 
 The process of building is controlled by *pom.xml* that performs the following actions:
+
 1. modifies property file *quimpconfig.properties* by setting there locations for user manual and changelog
 2. generate full site with statistics and changelog - this is related to local Trac instance and may not work when it is not available
 3. supports profiles:
