@@ -1,43 +1,28 @@
 # Developer zone
 
-## Logging
+## General information
 
-By default QuimP uses _log4j2_ framework and logs only warnings and errors to *stderr*. To change this behaviour one can provide his own configuration file (in _xml_ format compatible with _log4j2_) or use one of default configurations included in QuimP package. For example to get more informative logs, run Fiji as:
+The process of building is controlled by *pom.xml* that performs the following actions:
+1. modifies property file *quimpconfig.properties* by setting there locations for user manual and changelog
+2. generate full site with statistics and changelog - this is related to local Trac instance and may not work when it is not available
+3. supports profiles:
+  * development - set user manual to *snapshot* and use mocked filters
+  * installation - produce clean jar without dependencies, user manual points to *release*
+  * uber-release - produce jar with dependencies and manual points to *release*
+  * uber-snapshot - produce jar with dependencies and manual points to *snapshot*
 
-```sh
-./ImageJ-linux64 -Dquimp.debugLevel=qlog4j2.xml -- --java-home $JAVA_HOME
-``` 
+## Description of QuimP structure
 
-The first part of the command, ```-Dquimp.debugLevel=qlog4j2.xml``` sets Java system property for Java runtime environment used to start Fiji. The `qlog4j2.xml` is build-in _log4j_ configuration that logs everything above _DEBUG_ to console and file located in ```${sys:java.io.tmpdir}/QuimpLogs```. Anything after separator `--` relates to ImageJ/Fiji<sup>[1](#link1)</sup>.
+* [About](Readme) - Readme file
+* [BOA Plugin](BOA) - How QuimP works - free notes about
+* [Snake Plugin Interface](SnakePlugin) - Description of plugin interface
+* [Handling configuration](ConfigurationHandling) - Saving and loading various configurations
+* [Binary segmentation](BinarySeg) - About segmentation directly from black-white masks
 
-### Behind the scene
+### Development environment
 
-Every entry point to the application (like those plugins available
-from *QuimP Bar* should have the following configuration hardcoded:
+* [Useful Tools](UsefulTools) - Exemplary scripts that may be useful during development
+* [Logging](Logging) - Some about logging
+* [User manual](Manual) - Description of relations between QuimP project an user manual
+* [Exceptions in code](Exceptions) - How to use them
 
-```java
-static {
-        if (System.getProperty("quimp.debugLevel") == null)
-            Configurator.initialize(null, "log4j2_default.xml");
-        else
-            Configurator.initialize(null, System.getProperty("quimp.debugLevel"));
-    }
-```
-
-Basically, it loads `log4j2_default.xml` file (from classpath, available in package) when there
-is no system property `quimp.debugLevel` set. Default file offers basic logging everything above 
-**WARN** to console. The `quimp.debugLevel` property can be used for passing other configurations on run time:
-
-```sh
-./ImageJ-linux64 -Dquimp.debugLevel=qlog4j2.xml -- --java-home $JAVA_HOME
-```      
-
-Developers should set this property in Eclipse under run configurations either as: `-Dlog4j.configurationFile=file:src/main/resources/qlog4j2.xml` or with `quimp.debugLevel` property for every executable.
-
-Tests may not contain that `static` part of code. For them it is enough to set _log4j_ property: `Dlog4j.configurationFile=file:src/main/resources/qlog4j2.xml`. 
-
-The `quimp.debugLevel` property for has been introduced to avoid messing in Fiji configuration using wide understood log4j keys.
- 
-### Links
-
-[1]<a name="link1"></a> http://imagej.net/Java_Options

@@ -2,7 +2,7 @@
 
 QuimP is written in Java as a set of ImageJ plugins, thus it can be run on any platform that supports Java (Windows, MacOS, Linux). A fast processor and at least 4 GB of RAM is recommended (more in case of large datasets). 
 
-## Basic requirements
+# Basic requirements
 
 The following components are required to run QuimP:
 - ImageJ (or Fiji) in version 1.43 or later.  
