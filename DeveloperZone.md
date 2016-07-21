@@ -16,12 +16,12 @@ The process of building is controlled by *pom.xml* that performs the following a
 
 The QuimP uses [Doxygen](http://www.stack.nl/~dimitri/doxygen/) tool as main developer documentation builder. It works under the same principles as JavaDoc, nevertheless both systems are not fully compatible. Doxygen significantly extends JavaDoc by offering nice features like e.g. UML diagrams. The QuimP developer documentation is built using both systems (JavaDoc by Maven, Doxygen doc by external script *generateDoc.sh*) but in JavaDoc one can find many unsupported tags that have not been processed correctly. These documentations are available in locations:
 
-* [Doxygen](http://quimp.linkpc.net/html/doxygen/index.html)
+* [Doxygen](http://quimp.linkpc.net/html/doxygen/index.html) - includes also this wiki pages
 * [JavaDoc](http://quimp.linkpc.net/html/apidocs/)   
 
 ## Description of QuimP structure
 
-*Most of these links should be accessed from Doxygen documentation*
+*Most of these links should be accessed from [Doxygen documentation](http://quimp.linkpc.net/html/doxygen/index.html) because of specific features used for documenting the source code that are not supported by GitHub wiki*
 
 * [About](Readme) - Readme file
 * [BOA Plugin](BOA) - How QuimP works - free notes about
