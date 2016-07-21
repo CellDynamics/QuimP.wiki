@@ -21,6 +21,8 @@ The QuimP uses [Doxygen](http://www.stack.nl/~dimitri/doxygen/) tool as main dev
 
 ## Description of QuimP structure
 
+*Most of these links should be accessed from Doxygen documentation*
+
 * [About](Readme) - Readme file
 * [BOA Plugin](BOA) - How QuimP works - free notes about
 * [Snake Plugin Interface](SnakePlugin) - Description of plugin interface
