@@ -25,6 +25,8 @@ mvn clean package -P uber-release
 # When QuimP changes plugins will not notify this change thus mvn clean is recommended
 ```
 
+Relations among projects are depiced below.
+
 ![ProjectStructure](maven-structure.png)
 
 It is recommended to use `build-release.sh` script for producing either *release* or *snapshot* package.
