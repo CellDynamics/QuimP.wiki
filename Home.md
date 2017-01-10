@@ -8,6 +8,7 @@ You may be interested in:
 - [Requirements and installation](InstallationQuimP)
 - [Versioning](Versioning)
 - [About QuimP](HistoryQuimP)
+- [User manual](Manual)
 
 ***
 
