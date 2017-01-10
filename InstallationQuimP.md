@@ -24,7 +24,7 @@ Since May 2016 Fiji officially supports Java 8. Every new installation comes wit
  1. **Directory on Host**: _quimp-update-site/_
  1. **URL**: _http://pilip.lnx.warwick.ac.uk/quimp-update-site/_
 1. Tick checkbox on left.
-1. Close ImageJ updater and call _Help->Update Fiji_. You should see QuimP package.
+1. Close ImageJ updater and call _Help->Update Fiji_. You should see QuimP packages.
 
 ## Installation procedure for fresh Fiji installations (manual)
 
