@@ -15,7 +15,18 @@ QuimP will also function with Fiji, an extended version of ImageJ, available her
 
 Since May 2016 Fiji officially supports Java 8. Every new installation comes with bundled **Java 8**, old installations can be also upgraded, see [this link] (http://imagej.net/2016-05-10_-_ImageJ_HOWTO_-_Java_8,_Java_6,_Java_3D) for details.   
 
-## Installation procedure for fresh installations
+## Installation procedure for Java 8 enabled Fiji (automatic update site)
+
+1. Start Fiji
+1. Go to _Help->Update Fiji_ then click _Manage update sites_. Click _Add Update Site_ and then populate fields:
+ 1. **Name**: _QuimPUpdate_
+ 1. **Host**: _pilip.lnx.warwick.ac.uk_
+ 1. **Directory on Host**: _quimp-update-site/_
+ 1. **URL**: _http://pilip.lnx.warwick.ac.uk/quimp-update-site/_
+1. Tick checkbox on left.
+1. Close ImageJ updater and call _Help->Update Fiji_. You should see QuimP package.
+
+## Installation procedure for fresh Fiji installations (manual)
 
 1. Download and install ImageJ or [Fiji](http://fiji.sc/#download) (recommended).
 2. Download QuimP in latest available version from [here](http://www2.warwick.ac.uk/fac/sci/systemsbiology/staff/baniukiewicz/quimp/quimp-download/)
@@ -23,10 +34,11 @@ Since May 2016 Fiji officially supports Java 8. Every new installation comes wit
 4. **Remove any previous Quimp_ package from `plugins`**
 5. Run ImageJ/Fiji and head to the `Plugnis` menu. The `QuimP-xxxx` entry should be available there.
 
-## Installation procedure for existing installations
+## Installation procedure for existing (old) installations
 
 1. Download and install **Java 8**. For MacOS or Linux extra configuration steps may be necessary. Consult documentation relevant to your system.
 2. Consult [Fiji FAQ](http://imagej.net/Frequently_Asked_Questions) how to run ImageJ or Fiji with **Java 8**.
+ 1. http://imagej.net/2016-05-10_-_ImageJ_HOWTO_-_Java_8,_Java_6,_Java_3D can be also useful.
 3. Download QuimP in latest available version from [here](http://www2.warwick.ac.uk/fac/sci/systemsbiology/staff/baniukiewicz/quimp/quimp-download/)
 4. Unpack the content of `QuimP-xxxx.zip` archive (`xxxx` string stands for current QuimP version) into `plugins` folder located in the installation directory of ImageJ.
 5. **Remove any previous Quimp_ package from `plugins`**
