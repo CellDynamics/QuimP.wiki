@@ -1,4 +1,4 @@
-# Versions
+# Versioning
 
 Since 2016 a new development cycle has been started. New QuimP is backward compatible with previous version of  _QuimP11_ but offering new functionalities (like support for user plugins, saving/loading state), fixed bugs and thoroughly reworked code.
 
