@@ -6,7 +6,6 @@ Here you will find all information regarding installation, usage, released versi
 
 You may be interested in:
 - [About QuimP](HistoryQuimP)
-- [User manual](UserManual)
 
 ***
 
