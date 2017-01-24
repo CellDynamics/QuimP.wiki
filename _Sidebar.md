@@ -1,1 +1,1 @@
-**QuimP home page [is here](http://www2.warwick.ac.uk/fac/sci/systemsbiology/staff/baniukiewicz/quimp/)**
+**QuimP home page [is here](http://www.warwick.ac.uk/quimp)**
