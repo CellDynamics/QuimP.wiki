@@ -49,3 +49,9 @@ Then, in e.g. runner code set:
     System.setProperty("quimpconfig.superDebug", "true");
   }
 ```
+or in runner configuration in Eclipse:
+```
+-ea
+-Dlogback.configurationFile=quimp-logback.xml
+-Dquimpconfig.superDebug=true
+```
