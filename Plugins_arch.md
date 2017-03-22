@@ -1,1 +1,1 @@
-The plugins architecture is described in relevant JavaDoc section (uk.ac.warwick.wsbc.QuimP.plugin package). Check also [PluginTemplate](https://github.com/CellDynamics/QuimP/blob/master/src/main/java/uk/ac/warwick/wsbc/QuimP/plugin/PluginTemplate.java)
+The plugins architecture is described in relevant JavaDoc section (uk.ac.warwick.wsbc.QuimP.plugin package). Check also [PluginTemplate](https://github.com/CellDynamics/QuimP/blob/master/src/main/java/uk/ac/warwick/wsbc/quimp/plugin/PluginTemplate.java)
