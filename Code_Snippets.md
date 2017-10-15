@@ -1,24 +1,8 @@
 # Code snippets and coding rules..
 
-## Program
+## Exception logging
 
-### Exceptions
-Exceptions can be handled on two levels:
-
-1. Logged to console
-1. Logged to GUI
-
-#### Logging to console
-Use the following snippet:
-```java
-try {
-;
-} catch (Exception e) {
-    LOGGER.debug(e.getMessage(), e);
-    LOGGER.error("Random Walk Segmentation error: " + e.getMessage(), e);
-}
-```
-It allows to log exception with different details depending on configured logging. Refer to [wiki page](http://www2.warwick.ac.uk/fac/sci/dcs/people/till_bretschneider/quimp/wiki-pages/debugging) for details about external configuration of logger.
+Refer to [wiki page](http://www2.warwick.ac.uk/fac/sci/dcs/people/till_bretschneider/quimp/wiki-pages/debugging) for details about external configuration of logger.
 
 ## Debug
 Use `QuimP.SUPER_DEBUG` to enable additional (usually time consuming) debug:
