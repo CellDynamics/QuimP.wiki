@@ -1,8 +1,4 @@
-# Code snippets and coding rules..
-
-## Exception logging
-
-Refer to [wiki page](http://www2.warwick.ac.uk/fac/sci/dcs/people/till_bretschneider/quimp/wiki-pages/debugging) for details about external configuration of logger.
+# Code snippets
 
 ## Debug
 Use `QuimP.SUPER_DEBUG` to enable additional (usually time consuming) debug:
