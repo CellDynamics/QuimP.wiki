@@ -32,3 +32,5 @@ Copy the code above, change log level and then run QuimP as:
 ```
 ./ImageJ-linux64 -Dlogback.configurationFile=my-quimp-logback.xml -- --java-home $JAVA_HOME
 ```
+### Links
+- [[Code_Snippets#debug]]
