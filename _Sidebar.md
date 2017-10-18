@@ -8,3 +8,4 @@
 ### Developer zone
 
 - [Code Snippets](Code_Snippets)
+- [Logging](Logging)
