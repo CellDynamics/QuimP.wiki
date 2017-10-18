@@ -8,5 +8,3 @@ You may be interested in:
 - [About QuimP](HistoryQuimP)
 
 ***
-
-- [Developer zone](DeveloperZone)
