@@ -2,6 +2,5 @@
 
 ### QuimP Wiki pages
 
-[[Home]]
-
-[[History of QuimP|HistoryQuimP]]
+- [[Home]]
+- [[History of QuimP|HistoryQuimP]]
