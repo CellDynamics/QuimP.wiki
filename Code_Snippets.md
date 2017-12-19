@@ -8,7 +8,7 @@ TrackOutlineLocal track = new TrackOutlineLocal(ip.getProcessor(), 0).get(0); //
 Outline outlineOrg = track.getOutlines(STEPS, false);
 ```
 ## ROIs
-1. Save outlines as images (on one image)
+1. Save outlines as images (in one image)
  ```java
 RoiSaver.saveRois(tmpdir + "reo.tif", 512, 512, 
     outlineOrg.asList(), Color.GREEN, 
